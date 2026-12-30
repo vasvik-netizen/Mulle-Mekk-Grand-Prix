@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3]
+[gd_scene load_steps=17 format=3]
 
 [ext_resource type="Script" path="res://scripts/hub/Workshop.gd" id="1_workshop"]
 [ext_resource type="Texture2D" path="res://assets/art/backgrounds/workshop_day_bg.jpg" id="2_bg"]
@@ -10,6 +10,7 @@
 [ext_resource type="Script" path="res://scripts/systems/ClickableProp.gd" id="8_prop"]
 [ext_resource type="AudioStream" path="res://assets/audio/sfx/buffa_bark.wav" id="9_bark"]
 [ext_resource type="PackedScene" path="res://scenes/ui/PartsTray.tscn" id="10_tray"]
+[ext_resource type="PackedScene" path="res://scenes/ui/WorkshopHUD.tscn" id="11_hud"]
 
 [sub_resource type="Environment" id="Environment_workshop"]
 background_mode = 1
@@ -109,3 +110,5 @@ shape = SubResource("BoxShape3D_buffa")
 layer = 10
 
 [node name="PartsTray" parent="UILayer" instance=ExtResource("10_tray")]
+
+[node name="WorkshopHUD" parent="UILayer" instance=ExtResource("11_hud")]
