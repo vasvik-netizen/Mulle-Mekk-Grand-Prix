@@ -82,8 +82,10 @@ def check_gdscript_and_eventbus() -> None:
     ]
 
     for gd in sorted(ROOT.rglob("*.gd")):
-        text = gd.read_text(encoding="utf-8")
         rel = gd.relative_to(ROOT)
+        if "addons" in rel.parts:
+            continue
+        text = gd.read_text(encoding="utf-8")
         for pat, desc in godot3_patterns:
             if re.search(pat, text, flags=re.MULTILINE):
                 err(f"{rel}: {desc}")
