@@ -15,10 +15,10 @@ var unlocked_parts: Array[String] = [
 ]
 var damaged_parts: Array[String] = []
 var active_builds: Dictionary = {
-	"car": {"name": "Gule Lynet", "chassis_id": "car_chassis_rusty", "plate_text": "MULLE 1", "slots": {}},
-	"boat": {"name": "Sjøhesten", "chassis_id": "boat_hull_rowboat", "plate_text": "FJORD 1", "slots": {}},
-	"plane": {"name": "Vindpilen", "chassis_id": "plane_fuselage_wood", "plate_text": "SKY 1", "slots": {}},
-	"house": {"name": "Mulles Gård", "slots": {}, "upgrades": []}
+	"car": {"name": "Gule Lynet", "chassis_id": "car_chassis_rusty", "plate_text": "MULLE 1", "slots": {}, "slot_colors": {}},
+	"boat": {"name": "Sjøhesten", "chassis_id": "boat_hull_rowboat", "plate_text": "FJORD 1", "slots": {}, "slot_colors": {}},
+	"plane": {"name": "Vindpilen", "chassis_id": "plane_fuselage_wood", "plate_text": "SKY 1", "slots": {}, "slot_colors": {}},
+	"house": {"name": "Mulles Gård", "slots": {}, "slot_colors": {}, "upgrades": []}
 }
 var saved_garage_blueprints: Array[Dictionary] = []
 var active_missions: Array[String] = ["mission_first_drive"]
@@ -55,6 +55,42 @@ func repair_part(part_id: String) -> bool:
 		return true
 	return false
 
+func get_active_build(category_key: String) -> Dictionary:
+	var raw: Variant = active_builds.get(category_key, {})
+	if not (raw is Dictionary):
+		return {"slots": {}, "slot_colors": {}}
+	var copy: Dictionary = (raw as Dictionary).duplicate(true)
+	if not copy.has("slots") or not (copy["slots"] is Dictionary):
+		copy["slots"] = {}
+	if not copy.has("slot_colors") or not (copy["slot_colors"] is Dictionary):
+		copy["slot_colors"] = {}
+	return copy
+
+func set_active_build(category_key: String, build_data: Dictionary) -> void:
+	var copy: Dictionary = build_data.duplicate(true)
+	if not copy.has("slots") or not (copy["slots"] is Dictionary):
+		copy["slots"] = {}
+	if not copy.has("slot_colors") or not (copy["slot_colors"] is Dictionary):
+		copy["slot_colors"] = {}
+	active_builds[category_key] = copy
+
+func save_garage_blueprint(blueprint: Dictionary) -> void:
+	var copy: Dictionary = blueprint.duplicate(true)
+	var target_name: String = String(copy.get("name", "")).strip_edges()
+	if not target_name.is_empty():
+		copy["name"] = target_name
+		for i in range(saved_garage_blueprints.size()):
+			if String(saved_garage_blueprints[i].get("name", "")) == target_name:
+				saved_garage_blueprints[i] = copy
+				return
+	saved_garage_blueprints.append(copy)
+
+func delete_garage_blueprint(index: int) -> bool:
+	if index < 0 or index >= saved_garage_blueprints.size():
+		return false
+	saved_garage_blueprints.remove_at(index)
+	return true
+
 func to_save_dict() -> Dictionary:
 	return {
 		"scrap_points": scrap_points,
@@ -80,7 +116,23 @@ func load_from_dict(data: Dictionary) -> void:
 	unlocked_parts = _to_string_array(data.get("unlocked_parts", unlocked_parts))
 	damaged_parts = _to_string_array(data.get("damaged_parts", []))
 	if data.has("active_builds") and data["active_builds"] is Dictionary:
-		active_builds = data["active_builds"].duplicate(true)
+		var restored_builds: Dictionary = data["active_builds"].duplicate(true)
+		for key in restored_builds.keys():
+			var entry: Variant = restored_builds[key]
+			if entry is Dictionary:
+				if not entry.has("slots") or not (entry["slots"] is Dictionary):
+					entry["slots"] = {}
+				if not entry.has("slot_colors") or not (entry["slot_colors"] is Dictionary):
+					entry["slot_colors"] = {}
+		active_builds = restored_builds
+	if data.has("saved_garage_blueprints") and data["saved_garage_blueprints"] is Array:
+		var bps: Array[Dictionary] = []
+		for item in data["saved_garage_blueprints"]:
+			if item is Dictionary:
+				bps.append(item.duplicate(true))
+		saved_garage_blueprints = bps
+	else:
+		saved_garage_blueprints = []
 	if data.has("missions") and data["missions"] is Dictionary:
 		active_missions = _to_string_array(data["missions"].get("active", []))
 		completed_missions = _to_string_array(data["missions"].get("completed", []))
