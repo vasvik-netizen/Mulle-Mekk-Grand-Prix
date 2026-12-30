@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/body_pickup_cab.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_body_pickup_cab"
+display_name = "Gult førerhus"
+description = "Lunt førerhus med tak og vindu som beskytter mot regn."
+category = 0
+slot_type = 3
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = false
+weight = 34.0
+power = 0.0
+grip = 0.0
+aerodynamics = 5.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 10.0
+coziness = 40.0
+dashboard_action_id = ""
+solves_obstacles = Array[String](["rain"])
+mulle_comment = "Tak over hodet! Nå gjør det ingenting om himmelen åpner seg."

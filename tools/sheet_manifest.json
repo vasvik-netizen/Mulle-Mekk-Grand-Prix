@@ -1,0 +1,1113 @@
+{
+  "_meta": {
+    "schema_version": 3,
+    "source_drive_folder": "Mulle Mekk - Stilark",
+    "deprecated_files": [
+      {
+        "filename": "stilark_cast_og_varianter.png",
+        "reason": "Eldre, mer realistisk menneskestil før stil-låsen.",
+        "replaced_by": [
+          "stilark_hovedcast.png",
+          "stilark_mulle_varianter.png",
+          "stilark_buffa_varianter.png"
+        ]
+      },
+      {
+        "filename": "portrettark_uttrykk_4x4.png",
+        "reason": "Eldre, mer realistisk portrettstil før stil-låsen.",
+        "replaced_by": [
+          "stilark_portretter_4x4_v2.png"
+        ]
+      }
+    ]
+  },
+  "sheets": {
+    "stilark_hovedcast.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/cast",
+      "names": [
+        "mulle_idle",
+        "buffa_idle",
+        "figge_ferrum_idle",
+        "rival_idle"
+      ]
+    },
+    "stilark_mulle_varianter.png": {
+      "mode": "sprite",
+      "row_cols": [
+        4,
+        3
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/cast",
+      "names": [
+        "mulle_front",
+        "mulle_side",
+        "mulle_back",
+        "mulle_wave",
+        "mulle_pilot",
+        "mulle_lifevest",
+        "mulle_raincoat"
+      ]
+    },
+    "stilark_buffa_varianter.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/cast",
+      "names": [
+        "buffa_sit",
+        "buffa_walk",
+        "buffa_bark",
+        "buffa_lifevest"
+      ]
+    },
+    "stilark_portretter_4x4_v2.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/characters/portraits",
+      "names": [
+        "portrait_mulle_smile",
+        "portrait_mulle_think",
+        "portrait_mulle_surprised",
+        "portrait_mulle_laugh",
+        "portrait_buffa_happy",
+        "portrait_buffa_curious",
+        "portrait_buffa_bark",
+        "portrait_buffa_sleepy",
+        "portrait_figge_grin",
+        "portrait_figge_excited",
+        "portrait_figge_puzzled",
+        "portrait_figge_laugh",
+        "portrait_rival_smirk",
+        "portrait_rival_shocked",
+        "portrait_rival_annoyed",
+        "portrait_rival_soot"
+      ]
+    },
+    "stilark_npc_butikk_fisker_post_dommer.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/npcs",
+      "names": [
+        "npc_shopkeeper",
+        "npc_fisherman",
+        "npc_postman",
+        "npc_race_judge"
+      ]
+    },
+    "stilark_npc_baker_smed_bonde_fyr.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/npcs",
+      "names": [
+        "npc_baker",
+        "npc_blacksmith",
+        "npc_farmer_wife",
+        "npc_lighthouse_keeper"
+      ]
+    },
+    "stilark_npc_vet_kafe_blomst_skog.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/npcs",
+      "names": [
+        "npc_vet",
+        "npc_cafe_host",
+        "npc_florist",
+        "npc_ranger"
+      ]
+    },
+    "stilark_npc_laerer_rorlegger_urmaker_mekaniker.png": {
+      "mode": "sprite",
+      "grid": [
+        1,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/npcs",
+      "names": [
+        "npc_teacher",
+        "npc_plumber",
+        "npc_watchmaker",
+        "npc_old_mechanic"
+      ]
+    },
+    "stilark_npc_variert_grunnark.png": {
+      "mode": "sprite",
+      "grid": [
+        2,
+        5
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/characters/npcs",
+      "names": [
+        "npc_var_short_mechanic",
+        "npc_var_tall_telegraph",
+        "npc_var_ferry_captain",
+        "npc_var_bike_courier",
+        "npc_var_cheesemaker",
+        "npc_var_watchmaker_alt",
+        "npc_var_lumberjack",
+        "npc_var_radio_builder",
+        "npc_var_tall_judge",
+        "npc_var_dockworker"
+      ]
+    },
+    "deler_bil_3x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        3
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/car",
+      "names": [
+        "chassis_rusty",
+        "wheel_barrow",
+        "wheel_tractor",
+        "engine_mower",
+        "engine_v8",
+        "body_yellow_hood",
+        "fuel_jerrycan",
+        "extra_horn",
+        "extra_rocket"
+      ]
+    },
+    "deler_bat_3x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        3
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/boat",
+      "names": [
+        "hull_rowboat",
+        "hull_bathtub",
+        "engine_outboard",
+        "sail_patchwork",
+        "rudder_wood",
+        "extra_deckchair",
+        "anchor_iron",
+        "cabin_wheelhouse",
+        "extra_lifebuoy"
+      ]
+    },
+    "deler_fly_3x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        3
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/plane",
+      "names": [
+        "fuselage_wood",
+        "wing_biplane",
+        "tail_rudder",
+        "prop_wood",
+        "engine_radial",
+        "gear_wheels",
+        "gear_skis",
+        "seat_leather",
+        "extra_exhaust_copper"
+      ]
+    },
+    "deler_hus_3x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        3
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/parts/house",
+      "names": [
+        "foundation_stone",
+        "wall_red_timber",
+        "roof_trusses",
+        "roof_tiles",
+        "chimney_brick",
+        "window_muntins",
+        "door_green_porch",
+        "garden_greenhouse",
+        "garden_doghouse"
+      ]
+    },
+    "bil_karosseri_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/car",
+      "names": [
+        "body_wooden_bed",
+        "body_vintage_coupe",
+        "body_box_van",
+        "body_roadster",
+        "body_green_truck_cab",
+        "body_pickup_cab",
+        "body_canvas_cargo_bed",
+        "body_canvas_soft_top",
+        "body_chrome_grille",
+        "body_bullbar_bumper",
+        "body_fender_pair",
+        "body_trunk_lid",
+        "body_roof_rack",
+        "body_spare_tire",
+        "body_running_board",
+        "body_dual_exhaust"
+      ]
+    },
+    "bil_motor_hjul_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/car",
+      "names": [
+        "engine_twostroke",
+        "engine_steam",
+        "engine_electric",
+        "engine_inline4",
+        "wheel_whitewall",
+        "wheel_wooden_spoke",
+        "wheel_tracks",
+        "wheel_bicycle",
+        "part_gearbox",
+        "part_rear_axle",
+        "part_fuel_tank_steel",
+        "part_radiator",
+        "part_exhaust_pipe",
+        "part_battery_pack",
+        "part_leaf_springs",
+        "part_steering_column"
+      ]
+    },
+    "bat_ekstra_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/boat",
+      "names": [
+        "cabin_metal_wheelhouse",
+        "part_boat_smokestack",
+        "prop_paddlewheel",
+        "sail_rigging",
+        "steering_ship_wheel",
+        "extra_rope_cleat",
+        "extra_tire_fender",
+        "extra_boat_canopy",
+        "extra_fishing_net",
+        "extra_brass_searchlight",
+        "extra_bilge_pump",
+        "extra_compass",
+        "extra_oar_pair",
+        "part_transom_mount",
+        "extra_ships_bell",
+        "extra_brass_lantern"
+      ]
+    },
+    "bat_havn_ekstra_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/boat",
+      "names": [
+        "hull_sardine",
+        "hull_log_raft",
+        "hull_cabin_cruiser",
+        "hull_barrel_catamaran",
+        "sail_tall",
+        "sail_parasol",
+        "extra_diving_helmet",
+        "extra_crab_trap",
+        "prop_dock_section",
+        "prop_barrel_buoy",
+        "prop_seagull_post",
+        "prop_dock_crane",
+        "extra_engine_telegraph",
+        "extra_fishing_rod",
+        "prop_fish_crate",
+        "extra_anchor_chain"
+      ]
+    },
+    "fly_ekstra_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/plane",
+      "names": [
+        "fuselage_metal",
+        "wing_canvas_mono",
+        "wing_triplane",
+        "extra_tail_skid",
+        "extra_floats",
+        "engine_inline_aero",
+        "prop_fourblade",
+        "engine_jet_nozzle",
+        "cockpit_instruments",
+        "fuel_aero_tank",
+        "extra_wing_struts",
+        "extra_wind_dynamo",
+        "extra_radio_mast",
+        "extra_pilot_goggles",
+        "steering_flight_stick",
+        "engine_turbine_intake"
+      ]
+    },
+    "fly_sno_biome_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/parts/plane",
+      "names": [
+        "fuselage_stunt_red",
+        "hull_balloon_basket",
+        "extra_mail_parachute",
+        "wing_monoplane",
+        "prop_steel_threeblade",
+        "prop_snowy_pine",
+        "prop_snow_peak",
+        "prop_mountain_cabin",
+        "prop_runway_cone",
+        "prop_arch_hangar",
+        "vfx_cloud",
+        "prop_ski_ramp",
+        "prop_anemometer",
+        "prop_snowy_bridge",
+        "prop_moose",
+        "prop_timber_sled"
+      ]
+    },
+    "hus_hage_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/parts/house",
+      "names": [
+        "wall_gable",
+        "window_bay",
+        "chimney_stone",
+        "roof_dormer",
+        "porch_canopy",
+        "roof_weathervane_cupola",
+        "roof_gutter",
+        "flower_box",
+        "fence_picket",
+        "shed_tools",
+        "garden_birdhouse",
+        "garden_well",
+        "garden_rain_barrel",
+        "garden_woodpile",
+        "fence_wooden_gate",
+        "garden_rose_arch"
+      ]
+    },
+    "ekstra_oppfinnelser_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/extra",
+      "names": [
+        "extra_floral_sofa",
+        "extra_red_armchair",
+        "extra_woodstove",
+        "extra_gramophone",
+        "extra_vacuum_engine",
+        "extra_parasol_roof",
+        "extra_bike_pedals",
+        "extra_barrel_tank",
+        "extra_magnet_arm",
+        "extra_snowplow",
+        "extra_spring_bumper",
+        "extra_grandfather_clock",
+        "extra_headlights",
+        "extra_kitchen_sink",
+        "extra_radio_antenna",
+        "extra_steam_whistle"
+      ]
+    },
+    "kjoretoy_rival_npc_4x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/world/vehicles",
+      "names": [
+        "npc_rival_green_sportscar",
+        "npc_wood_racer",
+        "npc_red_tractor",
+        "npc_blue_mailvan",
+        "npc_tow_truck",
+        "npc_mahogany_speedboat",
+        "npc_fishing_trawler",
+        "npc_rival_biplane",
+        "npc_yellow_seaplane",
+        "npc_hay_wagon",
+        "npc_bicycle",
+        "npc_steamroller"
+      ]
+    },
+    "verden_skrot_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/world/props",
+      "names": [
+        "scrap_car_wreck",
+        "scrap_pile_metal",
+        "scrap_tire_stack",
+        "scrap_oil_drum",
+        "scrap_steel_beams",
+        "prop_toolbox",
+        "prop_wood_pallet",
+        "prop_road_sign",
+        "prop_handcart",
+        "prop_small_bridge",
+        "prop_red_mailbox",
+        "prop_bush_cluster",
+        "prop_rowboat_beached",
+        "prop_firewood_stack",
+        "prop_anvil",
+        "prop_crow"
+      ]
+    },
+    "props_verden_10.png": {
+      "mode": "sprite",
+      "grid": [
+        2,
+        5
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/world/props",
+      "names": [
+        "prop_pine_tree",
+        "prop_birch_tree",
+        "prop_mossy_rock",
+        "prop_skigard_fence",
+        "prop_red_barn",
+        "prop_lighthouse",
+        "prop_scrap_crate",
+        "prop_gas_pump",
+        "obstacle_cow",
+        "prop_windsock"
+      ]
+    },
+    "lop_hindringer_vfx_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/world/obstacles",
+      "names": [
+        "race_start_arch",
+        "race_hay_bale",
+        "race_checkered_flag",
+        "race_regatta_buoy",
+        "race_air_ring",
+        "obstacle_oil_slick",
+        "obstacle_fallen_log",
+        "obstacle_sheep",
+        "obstacle_roadblock",
+        "vfx_exhaust_puff",
+        "vfx_rocket_flame",
+        "vfx_mud_splash",
+        "vfx_water_spray",
+        "vfx_star_sparks",
+        "vfx_rain_cloud",
+        "race_cone_tires"
+      ]
+    },
+    "interior_stue_verksted_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/world/interior",
+      "names": [
+        "int_brick_fireplace",
+        "int_corkboard",
+        "int_striped_armchair",
+        "int_rag_rug",
+        "int_trophy_shelf",
+        "int_coffee_kettle",
+        "int_wall_phone",
+        "int_moose_head",
+        "int_lathe",
+        "int_paint_buckets",
+        "int_boxing_gloves",
+        "int_blueprint_rolls",
+        "int_dog_bed",
+        "int_workbench",
+        "int_workshop_lamp",
+        "int_potted_plant"
+      ]
+    },
+    "ui_dashbord_8.png": {
+      "mode": "sprite",
+      "grid": [
+        2,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/ui",
+      "names": [
+        "dash_steering_wheel",
+        "dash_speedometer_dial",
+        "dash_fuel_gauge",
+        "dash_rocket_lever",
+        "dash_brass_horn",
+        "dash_winch_crank",
+        "dash_wood_radio",
+        "dash_folded_map"
+      ]
+    },
+    "ui_rammer_ikoner_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/ui",
+      "names": [
+        "ui_mission_note",
+        "ui_speech_bubble",
+        "ui_wood_button",
+        "ui_license_plate",
+        "ui_snap_ring_green",
+        "icon_wrench",
+        "icon_map",
+        "icon_book",
+        "icon_gear",
+        "icon_fuel_drop",
+        "icon_weight_anvil",
+        "icon_power_bolt",
+        "icon_cozy_heart",
+        "icon_star_medal",
+        "ui_pointer_hand",
+        "ui_wood_arrow"
+      ]
+    },
+    "minispill_verktoy_3x3.png": {
+      "mode": "sprite",
+      "grid": [
+        3,
+        3
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/minigames",
+      "names": [
+        "mg_wrench",
+        "mg_oil_can",
+        "mg_pliers",
+        "mg_pocket_watch",
+        "mg_rusty_bolt",
+        "mg_spark_plug",
+        "mg_gold_trophy",
+        "mg_polaroid_camera",
+        "mg_fjord_fish"
+      ]
+    },
+    "minispill_verktoy_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/minigames",
+      "names": [
+        "mg2_wrench",
+        "mg2_oil_can",
+        "mg2_wire_cutters",
+        "mg2_ball_hammer",
+        "mg2_pocket_watch",
+        "mg2_bolt_nut",
+        "mg2_spark_plug",
+        "mg2_coil_spring",
+        "mg2_cogwheel",
+        "mg2_blowtorch",
+        "mg2_screwdriver",
+        "mg2_nail_box",
+        "mg2_trophy",
+        "mg2_camera",
+        "mg2_fish",
+        "mg2_ribbon_medal"
+      ]
+    },
+    "terreng_atlas_1_2x2.jpg": {
+      "mode": "seamless_tile",
+      "grid": [
+        2,
+        2
+      ],
+      "size": 1024,
+      "out_dir": "assets/art/world/tiles",
+      "names": [
+        "tile_meadow",
+        "tile_gravel_road",
+        "tile_fjord_water",
+        "tile_mud_puddles"
+      ]
+    },
+    "terreng_atlas_2_papir_2x2.jpg": {
+      "mode": "seamless_tile",
+      "grid": [
+        2,
+        2
+      ],
+      "size": 1024,
+      "out_dir": "assets/art/world/tiles",
+      "names": [
+        "tile_asphalt",
+        "tile_snow",
+        "tile_beach_sand",
+        "paper_texture"
+      ],
+      "extra_copy": {
+        "paper_texture": "assets/art/ui/paper_texture.png"
+      }
+    },
+    "bakgrunn_verksted_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/workshop_day_bg.jpg"
+    },
+    "bakgrunn_verksted_kveld.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/workshop_night_bg.jpg"
+    },
+    "bakgrunn_brygge_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/dock_day_bg.jpg"
+    },
+    "bakgrunn_brygge_skumring.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/dock_evening_bg.jpg"
+    },
+    "bakgrunn_hangar_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/hangar_day_bg.jpg"
+    },
+    "bakgrunn_hangar_solnedgang.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/hangar_evening_bg.jpg"
+    },
+    "bakgrunn_gardstun_tom_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/farmstead_empty_day_bg.jpg"
+    },
+    "bakgrunn_gardstun_regn.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/farmstead_rain_bg.jpg"
+    },
+    "bakgrunn_stue_pokal.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/living_room_bg.jpg"
+    },
+    "bakgrunn_skraphaug_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/scrapyard_day_bg.jpg"
+    },
+    "bakgrunn_skraphaug_kveld.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/scrapyard_evening_bg.jpg"
+    },
+    "bakgrunn_bensinstasjon_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/gas_station_day_bg.jpg"
+    },
+    "bakgrunn_bensinstasjon_regn.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/gas_station_rain_bg.jpg"
+    },
+    "bakgrunn_utstillingsplass.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/exhibition_ground_bg.jpg"
+    },
+    "bakgrunn_fyrtarn_oy.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/lighthouse_island_bg.jpg"
+    },
+    "bakgrunn_hoyfjell_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/mountain_summit_day_bg.jpg"
+    },
+    "bakgrunn_hoyfjell_storm.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/mountain_storm_bg.jpg"
+    },
+    "bakgrunn_vrakstrand.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/coastal_beach_bg.jpg"
+    },
+    "bakgrunn_bygdetorg_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/village_square_day_bg.jpg"
+    },
+    "bakgrunn_bygdetorg_kveld.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/village_square_evening_bg.jpg"
+    },
+    "bakgrunn_skog_trebro.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/forest_bridge_bg.jpg"
+    },
+    "bakgrunn_gjormehull.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/mud_crossing_bg.jpg"
+    },
+    "bakgrunn_fjelltunnel.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/mountain_tunnel_bg.jpg"
+    },
+    "bakgrunn_grand_prix_start.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/grand_prix_start_bg.jpg"
+    },
+    "bakgrunn_regatta_start.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/regatta_start_bg.jpg"
+    },
+    "bakgrunn_tittelskjerm.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/title_screen_bg.jpg"
+    },
+    "minispill_arbeidsbenk_bg.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/minigames/repair_bench_bg.jpg"
+    },
+    "minispill_samleband_bg.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/minigames/conveyor_bg.jpg"
+    },
+    "minispill_fiske_bg.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/minigames/fishing_bg.jpg"
+    },
+    "kart_verdenskart.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/ui/world_map_bg.jpg"
+    },
+    "ui_mestertegning_tavle.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/ui/master_blueprint_bg.jpg"
+    },
+    "ui_mekkebok_album.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/ui/mechanic_book_bg.jpg"
+    },
+    "terreng_atlas_3_2x2.jpg": {
+      "mode": "seamless_tile",
+      "grid": [
+        2,
+        2
+      ],
+      "size": 512,
+      "out_dir": "assets/art/terrain",
+      "names": [
+        "tile_cobblestone",
+        "tile_forest_floor",
+        "tile_dock_planks",
+        "tile_mountain_slate"
+      ]
+    },
+    "terreng_atlas_4_2x2.jpg": {
+      "mode": "seamless_tile",
+      "grid": [
+        2,
+        2
+      ],
+      "size": 512,
+      "out_dir": "assets/art/terrain",
+      "names": [
+        "tile_wheat_field",
+        "tile_autumn_heather",
+        "tile_wet_forest_road",
+        "tile_falu_red_timber"
+      ]
+    },
+    "bil_ekstra_2_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/car",
+      "names": [
+        "car_supercharger_chrome",
+        "car_winch_front",
+        "car_spoiler_wood",
+        "car_tire_studded",
+        "car_headlights_round",
+        "car_roof_rack_luggage",
+        "car_exhaust_twin",
+        "car_bumper_bullbar",
+        "car_plow_snow",
+        "car_horn_trumpet",
+        "car_tank_barrel",
+        "car_seat_leather",
+        "car_wheel_wooden_spoke",
+        "car_antenna_radio",
+        "car_toolbox_red",
+        "car_spare_tire_mount"
+      ]
+    },
+    "bat_ekstra_2_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/boat",
+      "names": [
+        "boat_figurehead_dragon",
+        "boat_boiler_steam",
+        "boat_awning_striped",
+        "boat_pontoons_pair",
+        "boat_rudder_wood",
+        "boat_anchor_rusty",
+        "boat_foghorn_brass",
+        "boat_lantern_bow",
+        "boat_paddlewheel_side",
+        "boat_lifebuoy_red",
+        "boat_helm_wheel",
+        "boat_mast_crow_nest",
+        "boat_crab_trap",
+        "boat_fishing_rod_mount",
+        "boat_flag_pennant",
+        "boat_oars_crossed"
+      ]
+    },
+    "bydeler_bygninger_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/world/buildings",
+      "names": [
+        "bldg_post_office",
+        "bldg_bakery",
+        "bldg_general_store",
+        "bldg_village_church",
+        "bldg_smith_forge",
+        "bldg_boathouse_red",
+        "bldg_cafe_terrace",
+        "bldg_clock_tower",
+        "prop_town_fountain",
+        "prop_market_stall",
+        "prop_street_lamp",
+        "prop_park_bench",
+        "prop_mailbox_red",
+        "prop_notice_board",
+        "prop_flagpole_norway",
+        "prop_cobble_arch"
+      ]
+    },
+    "fly_ekstra_2_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/parts/plane",
+      "names": [
+        "plane_tail_boom",
+        "plane_cowling_copper",
+        "plane_balloon_dirigible",
+        "plane_gear_skis_v2",
+        "plane_prop_three_blade",
+        "plane_floats_seaplane",
+        "plane_wing_triplane",
+        "plane_cockpit_canopy",
+        "plane_mail_drop_chute",
+        "plane_smoke_trail_can",
+        "plane_rudder_striped",
+        "plane_engine_inline",
+        "plane_wing_struts",
+        "plane_landing_light",
+        "plane_fuel_wingtank",
+        "plane_tailwheel_spring"
+      ]
+    },
+    "hus_ekstra_2_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "bottom",
+      "out_dir": "assets/art/parts/house",
+      "names": [
+        "house_wall_log_timber",
+        "house_roof_turf_grass",
+        "house_porch_veranda",
+        "house_oven_stone_bakery",
+        "house_tree_apple",
+        "house_window_shutters",
+        "house_door_carved",
+        "house_dormer_window",
+        "house_rain_barrel",
+        "house_woodpile_shed",
+        "house_weathervane_rooster",
+        "house_flowerbox_red",
+        "house_fence_picket",
+        "house_well_stone",
+        "house_greenhouse_small",
+        "house_mailbox_farm"
+      ]
+    },
+    "ui_kart_overlays_fog_4x4.png": {
+      "mode": "sprite",
+      "grid": [
+        4,
+        4
+      ],
+      "size": 512,
+      "anchor": "center",
+      "out_dir": "assets/art/ui/map",
+      "names": [
+        "fog_cloud_1",
+        "fog_fjord_mist",
+        "fog_highland_swirl",
+        "fog_cloud_bank",
+        "pin_red",
+        "pin_anchor",
+        "pin_star",
+        "icon_magnifier",
+        "map_marker_car",
+        "map_marker_boat",
+        "map_marker_plane",
+        "map_compass_rose",
+        "map_signpost",
+        "map_padlock",
+        "map_question_mark",
+        "map_flag_dotted"
+      ]
+    },
+    "bakgrunn_havnegate_dag.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/bakgrunn_havnegate_dag.jpg"
+    },
+    "bakgrunn_hostskog_sagbruk.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/bakgrunn_hostskog_sagbruk.jpg"
+    },
+    "bakgrunn_gruvedalen.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/bakgrunn_gruvedalen.jpg"
+    },
+    "bakgrunn_ornetoppen_flystripe.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/bakgrunn_ornetoppen_flystripe.jpg"
+    },
+    "bakgrunn_smuglervika.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/backgrounds/bakgrunn_smuglervika.jpg"
+    },
+    "kart_verdenskart_v2.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/ui/kart_verdenskart_v2.jpg"
+    },
+    "kart_verdenskart_v3_utvidet.jpg": {
+      "mode": "copy_raw",
+      "out_path": "assets/art/ui/kart_verdenskart_v3_utvidet.jpg"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "mission_first_drive",
+    "title": "Første prøvetur",
+    "giver": "Mulle",
+    "description": "Bygg en kjørbar bil i verkstedet og ta den første turen ut på tunet.",
+    "required_obstacle": "",
+    "reward_scrap": 50,
+    "reward_parts": [
+      "car_extra_horn"
+    ],
+    "next_mission": "mission_cow_jam"
+  },
+  {
+    "id": "mission_cow_jam",
+    "title": "Kuer på grusveien",
+    "giver": "Bondekona",
+    "description": "Monter messinghorn og tut kuene vekk fra bygdeveien.",
+    "required_obstacle": "cows",
+    "reward_scrap": 75,
+    "reward_parts": [
+      "car_wheel_tractor"
+    ],
+    "next_mission": "mission_figge_visit"
+  },
+  {
+    "id": "mission_figge_visit",
+    "title": "Skrotjakt hos Figge",
+    "giver": "Figge Ferrum",
+    "description": "Kom deg forbi gjørmehullet til skraphaugen og hjelp Figge med skruesortering.",
+    "required_obstacle": "mud",
+    "reward_scrap": 100,
+    "reward_parts": [],
+    "reward_damaged_parts": [
+      "car_engine_v8"
+    ],
+    "next_mission": "mission_v8_repair"
+  },
+  {
+    "id": "mission_v8_repair",
+    "title": "Liv i åtteren!",
+    "giver": "Mulle",
+    "description": "Reparer den rustne V8-motoren på arbeidsbenken.",
+    "required_obstacle": "",
+    "reward_scrap": 100,
+    "reward_parts": [
+      "car_engine_v8"
+    ],
+    "next_mission": "mission_mail_run"
+  },
+  {
+    "id": "mission_mail_run",
+    "title": "Ekspresspost i bygda",
+    "giver": "Postbudet",
+    "description": "Lever minst 6 postpakker langs bygderuta før klokka renner ut.",
+    "required_obstacle": "",
+    "reward_scrap": 120,
+    "reward_parts": [
+      "car_extra_headlights"
+    ],
+    "next_mission": "mission_tunnel_delivery"
+  },
+  {
+    "id": "mission_tunnel_delivery",
+    "title": "Gjennom mørke kløfta",
+    "giver": "Fyrvokteren",
+    "description": "Monter billykter og kjør gjennom fjelltunnelen med ny pære til fyrtårnet.",
+    "required_obstacle": "dark_tunnel",
+    "reward_scrap": 150,
+    "reward_parts": [
+      "car_extra_rocket"
+    ],
+    "next_mission": "mission_grand_prix"
+  },
+  {
+    "id": "mission_grand_prix",
+    "title": "Bygde-Grand Prix",
+    "giver": "Bygderivalen",
+    "description": "Still til start med din egen bil og vinn 3 runder på grusbanen.",
+    "required_obstacle": "steep_hill",
+    "reward_scrap": 250,
+    "reward_parts": [
+      "boat_hull_rowboat",
+      "boat_engine_outboard",
+      "boat_rudder_wood"
+    ],
+    "next_mission": "mission_fjord_fish"
+  },
+  {
+    "id": "mission_fjord_fish",
+    "title": "Fangst til Buffa",
+    "giver": "Fiskeren",
+    "description": "Bygg din første båt med fiskestang og fang 3 fjordfisk til Buffa.",
+    "required_obstacle": "",
+    "reward_scrap": 200,
+    "reward_parts": [
+      "boat_sail_patchwork"
+    ],
+    "next_mission": ""
+  }
+]

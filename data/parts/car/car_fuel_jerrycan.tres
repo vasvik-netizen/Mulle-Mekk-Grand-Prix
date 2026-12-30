@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/fuel_jerrycan.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_fuel_jerrycan"
+display_name = "Rusten bensinkanne"
+description = "Enkel starttank som holder til kortere turer i bygda."
+category = 0
+slot_type = 4
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = false
+weight = 10.0
+power = 0.0
+grip = 0.0
+aerodynamics = 0.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 1
+fuel_capacity = 65.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 5.0
+dashboard_action_id = ""
+solves_obstacles = Array[String]([])
+mulle_comment = "En skvett på kanna, så er vi i gang!"

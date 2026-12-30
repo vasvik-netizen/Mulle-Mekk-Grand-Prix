@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/extra/extra_snowplow.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_extra_snowplow"
+display_name = "Brøyteskjær"
+description = "Solid stålskjær i front som rydder snø og kvist av veien."
+category = 0
+slot_type = 17
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = false
+weight = 26.0
+power = 0.0
+grip = 15.0
+aerodynamics = -10.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 10.0
+dashboard_action_id = "snowplow"
+solves_obstacles = Array[String](["snow"])
+mulle_comment = "Snøfonna har ikke en sjanse mot dette skjæret!"

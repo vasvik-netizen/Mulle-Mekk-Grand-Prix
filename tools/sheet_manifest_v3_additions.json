@@ -1,0 +1,223 @@
+{
+  "version": "3.0-additions",
+  "note": "Slå sammen disse 15 nye oppføringene inn i tools/sheet_manifest.json (i tillegg til de 64 v2-filene). Totalt 79 kanoniske bildefiler i Drive.",
+  "sheets": [
+    {
+      "file": "terreng_atlas_3_2x2.jpg",
+      "mode": "seamless_tile",
+      "rows": 2,
+      "cols": 2,
+      "out_dir": "assets/art/terrain",
+      "names": [
+        "tile_cobblestone",
+        "tile_forest_floor",
+        "tile_dock_planks",
+        "tile_mountain_slate"
+      ]
+    },
+    {
+      "file": "terreng_atlas_4_2x2.jpg",
+      "mode": "seamless_tile",
+      "rows": 2,
+      "cols": 2,
+      "out_dir": "assets/art/terrain",
+      "names": [
+        "tile_wheat_field",
+        "tile_autumn_heather",
+        "tile_wet_forest_road",
+        "tile_falu_red_timber"
+      ]
+    },
+    {
+      "file": "bil_ekstra_2_4x4.png",
+      "mode": "sprite",
+      "anchor": "center",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/parts/car",
+      "names": [
+        "car_supercharger_chrome",
+        "car_winch_front",
+        "car_spoiler_wood",
+        "car_tire_studded",
+        "car_headlights_round",
+        "car_roof_rack_luggage",
+        "car_exhaust_twin",
+        "car_bumper_bullbar",
+        "car_plow_snow",
+        "car_horn_trumpet",
+        "car_tank_barrel",
+        "car_seat_leather",
+        "car_wheel_wooden_spoke",
+        "car_antenna_radio",
+        "car_toolbox_red",
+        "car_spare_tire_mount"
+      ]
+    },
+    {
+      "file": "bat_ekstra_2_4x4.png",
+      "mode": "sprite",
+      "anchor": "center",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/parts/boat",
+      "names": [
+        "boat_figurehead_dragon",
+        "boat_boiler_steam",
+        "boat_awning_striped",
+        "boat_pontoons_pair",
+        "boat_rudder_wood",
+        "boat_anchor_rusty",
+        "boat_foghorn_brass",
+        "boat_lantern_bow",
+        "boat_paddlewheel_side",
+        "boat_lifebuoy_red",
+        "boat_helm_wheel",
+        "boat_mast_crow_nest",
+        "boat_crab_trap",
+        "boat_fishing_rod_mount",
+        "boat_flag_pennant",
+        "boat_oars_crossed"
+      ]
+    },
+    {
+      "file": "bydeler_bygninger_4x4.png",
+      "mode": "sprite",
+      "anchor": "bottom",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/world/buildings",
+      "names": [
+        "bldg_post_office",
+        "bldg_bakery",
+        "bldg_general_store",
+        "bldg_village_church",
+        "bldg_smith_forge",
+        "bldg_boathouse_red",
+        "bldg_cafe_terrace",
+        "bldg_clock_tower",
+        "prop_town_fountain",
+        "prop_market_stall",
+        "prop_street_lamp",
+        "prop_park_bench",
+        "prop_mailbox_red",
+        "prop_notice_board",
+        "prop_flagpole_norway",
+        "prop_cobble_arch"
+      ]
+    },
+    {
+      "file": "fly_ekstra_2_4x4.png",
+      "mode": "sprite",
+      "anchor": "center",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/parts/plane",
+      "names": [
+        "plane_tail_boom",
+        "plane_cowling_copper",
+        "plane_balloon_dirigible",
+        "plane_gear_skis_v2",
+        "plane_prop_three_blade",
+        "plane_floats_seaplane",
+        "plane_wing_triplane",
+        "plane_cockpit_canopy",
+        "plane_mail_drop_chute",
+        "plane_smoke_trail_can",
+        "plane_rudder_striped",
+        "plane_engine_inline",
+        "plane_wing_struts",
+        "plane_landing_light",
+        "plane_fuel_wingtank",
+        "plane_tailwheel_spring"
+      ]
+    },
+    {
+      "file": "hus_ekstra_2_4x4.png",
+      "mode": "sprite",
+      "anchor": "bottom",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/parts/house",
+      "names": [
+        "house_wall_log_timber",
+        "house_roof_turf_grass",
+        "house_porch_veranda",
+        "house_oven_stone_bakery",
+        "house_tree_apple",
+        "house_window_shutters",
+        "house_door_carved",
+        "house_dormer_window",
+        "house_rain_barrel",
+        "house_woodpile_shed",
+        "house_weathervane_rooster",
+        "house_flowerbox_red",
+        "house_fence_picket",
+        "house_well_stone",
+        "house_greenhouse_small",
+        "house_mailbox_farm"
+      ]
+    },
+    {
+      "file": "ui_kart_overlays_fog_4x4.png",
+      "mode": "sprite",
+      "anchor": "center",
+      "rows": 4,
+      "cols": 4,
+      "out_dir": "assets/art/ui/map",
+      "names": [
+        "fog_cloud_1",
+        "fog_fjord_mist",
+        "fog_highland_swirl",
+        "fog_cloud_bank",
+        "pin_red",
+        "pin_anchor",
+        "pin_star",
+        "icon_magnifier",
+        "map_marker_car",
+        "map_marker_boat",
+        "map_marker_plane",
+        "map_compass_rose",
+        "map_signpost",
+        "map_padlock",
+        "map_question_mark",
+        "map_flag_dotted"
+      ]
+    },
+    {
+      "file": "bakgrunn_havnegate_dag.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/backgrounds"
+    },
+    {
+      "file": "bakgrunn_hostskog_sagbruk.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/backgrounds"
+    },
+    {
+      "file": "bakgrunn_gruvedalen.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/backgrounds"
+    },
+    {
+      "file": "bakgrunn_ornetoppen_flystripe.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/backgrounds"
+    },
+    {
+      "file": "bakgrunn_smuglervika.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/backgrounds"
+    },
+    {
+      "file": "kart_verdenskart_v2.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/ui"
+    },
+    {
+      "file": "kart_verdenskart_v3_utvidet.jpg",
+      "mode": "copy_raw",
+      "out_dir": "assets/art/ui"
+    }
+  ]
+}

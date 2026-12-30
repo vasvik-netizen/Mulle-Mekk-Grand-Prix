@@ -1,0 +1,49 @@
+[
+  {
+    "id": "rocket_deckchair",
+    "required_parts": [
+      "car_extra_rocket",
+      "boat_extra_deckchair"
+    ],
+    "line": "Rakettmotor bak en fluktstol? Dette blir enten fartsrekord eller rett til månen, Buffa!"
+  },
+  {
+    "id": "v8_barrow",
+    "required_parts": [
+      "car_engine_v8",
+      "car_wheel_barrow"
+    ],
+    "line": "Åttesylindret kraftverk på trillebårhjul... Jaja, gummien holder vel til første sving!"
+  },
+  {
+    "id": "bathtub_outboard",
+    "required_parts": [
+      "boat_hull_bathtub",
+      "boat_engine_outboard"
+    ],
+    "line": "Et motorisert badekar! Bare pass på at proppen sitter skikkelig i!"
+  },
+  {
+    "id": "tractor_horn",
+    "required_parts": [
+      "car_wheel_tractor",
+      "car_extra_horn"
+    ],
+    "line": "Nå kan både gjørma og kuene bare passe seg!"
+  },
+  {
+    "id": "woodstove_car",
+    "required_parts": [
+      "car_extra_woodstove"
+    ],
+    "line": "Vedovn i bilen! Da fryser vi i alle fall ikke på tærne opp mot høyfjellet."
+  },
+  {
+    "id": "v8_rocket",
+    "required_parts": [
+      "car_engine_v8",
+      "car_extra_rocket"
+    ],
+    "line": "V8 OG rakett-booster! Nå får bygderivalen svelge grus!"
+  }
+]

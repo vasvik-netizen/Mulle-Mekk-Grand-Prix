@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/engine_steam.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_engine_steam"
+display_name = "Dampkjele"
+description = "Gammeldags dampkraft med høyt dreiemoment og god sjarm."
+category = 0
+slot_type = 2
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = false
+blueprint_key_part = false
+weight = 48.0
+power = 95.0
+grip = 0.0
+aerodynamics = -5.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 3
+fuel_capacity = 25.0
+fuel_burn_rate = 1.5
+cooling = 25.0
+coziness = 35.0
+dashboard_action_id = ""
+solves_obstacles = Array[String](["heavy_cargo"])
+mulle_comment = "Tøff-tøff! Sterk som en arbeidshest i motbakke."

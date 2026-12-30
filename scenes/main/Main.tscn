@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/main/Main.gd" id="1_main"]
+[ext_resource type="Shader" path="res://shaders/watercolor_paper.gdshader" id="2_paper"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_paper"]
+shader = ExtResource("2_paper")
+shader_parameter/paper_strength = 0.1
+shader_parameter/tile_scale = 3.0
+shader_parameter/vignette_strength = 0.15
+
+[node name="Main" type="Node"]
+script = ExtResource("1_main")
+
+[node name="SceneContainer" type="Node" parent="."]
+
+[node name="PaperOverlayLayer" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="PaperRect" type="ColorRect" parent="PaperOverlayLayer"]
+material = SubResource("ShaderMaterial_paper")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

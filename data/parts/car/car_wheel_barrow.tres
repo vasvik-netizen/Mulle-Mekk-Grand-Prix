@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/wheel_barrow.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_wheel_barrow"
+display_name = "Trillebårhjul"
+description = "Lette små hjul som triller fint på tørr vei, men hater gjørme."
+category = 0
+slot_type = 1
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = false
+blueprint_key_part = false
+weight = 8.0
+power = 0.0
+grip = 18.0
+aerodynamics = 0.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 5.0
+dashboard_action_id = ""
+solves_obstacles = Array[String]([])
+mulle_comment = "Trillebårhjul! De ruller lett, men hold deg unna gjørmehullene."

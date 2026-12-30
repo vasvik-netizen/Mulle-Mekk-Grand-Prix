@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "map_texture": "res://assets/art/ui/kart_verdenskart_v3_utvidet.jpg",
+  "fog_zones": {
+    "mining_valley": {
+      "unlock_condition": "entered_tunnel_with_lights",
+      "label": "Gruvedalen (krever frontlykter i tunnelen)",
+      "clouds": [
+        [
+          0.24,
+          0.39
+        ]
+      ]
+    },
+    "outer_sea": {
+      "unlock_condition": "launched_boat",
+      "label": "Ytterhavet (krever båt)",
+      "clouds": [
+        [
+          0.75,
+          0.36
+        ],
+        [
+          0.84,
+          0.44
+        ],
+        [
+          0.92,
+          0.8
+        ]
+      ]
+    },
+    "highlands": {
+      "unlock_condition": "took_off_plane",
+      "label": "Høyfjellet (krever fly)",
+      "clouds": [
+        [
+          0.11,
+          0.27
+        ],
+        [
+          0.26,
+          0.22
+        ],
+        [
+          0.38,
+          0.24
+        ]
+      ]
+    }
+  },
+  "pois": [
+    {
+      "id": "mulle_farm",
+      "name": "Mulles gård & verksted",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "CAR",
+        "HOUSE"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.15,
+        0.52
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/workshop_day_bg.jpg",
+      "npc_ids": [
+        "mulle",
+        "buffa"
+      ],
+      "activity_type": "hub_workshop",
+      "activity_label": "Bilbygging, husbygging, arbeidsbenk-reparasjon & pokalstue",
+      "quest_id": "mission_first_drive",
+      "quest_title": "Første prøvetur",
+      "loot_parts": [
+        "car_extra_horn",
+        "house_foundation_stone"
+      ],
+      "secret_id": "secret_workshop_diorama",
+      "secret_hint": "Klikk på elghodet, radioen, kaffekjelen og veggtelefonen for skjulte skrotpoeng og replikker."
+    },
+    {
+      "id": "mulle_dock",
+      "name": "Mulles båtbrygge",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "BOAT"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.07,
+        0.57
+      ],
+      "pin_type": "pin_anchor",
+      "background": "res://assets/art/backgrounds/dock_day_bg.jpg",
+      "npc_ids": [
+        "mulle",
+        "buffa"
+      ],
+      "activity_type": "hub_dock",
+      "activity_label": "Båtbygging, sjøsetting & krabbeteine-sjekk",
+      "quest_id": "mission_first_boat",
+      "quest_title": "Sjøsetting på fjorden",
+      "loot_parts": [
+        "boat_hull_rowboat",
+        "boat_rudder_wood"
+      ],
+      "secret_id": "secret_dock_crab_trap",
+      "secret_hint": "Dra opp den gamle krabbeteina ved bryggekanten for skjult skrot og et gammelt jernanker."
+    },
+    {
+      "id": "mulle_airstrip",
+      "name": "Mulles rullebane & hangar",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "PLANE"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.18,
+        0.64
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/hangar_day_bg.jpg",
+      "npc_ids": [
+        "mulle",
+        "buffa"
+      ],
+      "activity_type": "hub_hangar",
+      "activity_label": "Flybygging, vindpølse-sjekk & prøveflyvning",
+      "quest_id": "mission_first_flight",
+      "quest_title": "Vinger over bygda",
+      "loot_parts": [
+        "plane_fuselage_wood",
+        "plane_wing_biplane",
+        "plane_prop_wood"
+      ],
+      "secret_id": "secret_hangar_propeller",
+      "secret_hint": "Snurr på den gamle trepropellen på hangarveggen for å finne en skjult lakkfarge."
+    },
+    {
+      "id": "mud_bog",
+      "name": "Gjørmehullet",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [
+        "mud"
+      ],
+      "fog_zone": "",
+      "map_pos": [
+        0.3,
+        0.75
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/mud_crossing_bg.jpg",
+      "npc_ids": [
+        "npc_farmer_wife",
+        "npc_var_lumberjack"
+      ],
+      "activity_type": "rescue_event",
+      "activity_label": "Trekk løs fastkjørt traktor med vinsj eller traktorhjul",
+      "quest_id": "mission_mud_rescue",
+      "quest_title": "Sitter fast i myra!",
+      "loot_parts": [
+        "car_winch_front",
+        "car_wheel_tractor"
+      ],
+      "secret_id": "secret_mud_buried_tire",
+      "secret_hint": "Bruk vinsj eller magnet ved trestubben i myra for å hale opp piggdekk."
+    },
+    {
+      "id": "figge_scrapyard",
+      "name": "Figge Ferrums skraphaug",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.32,
+        0.5
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/scrapyard_day_bg.jpg",
+      "npc_ids": [
+        "figge_ferrum"
+      ],
+      "activity_type": "minigame_screw_sort",
+      "activity_label": "Minispill: Skruesortering på samlebånd & skrot-byttehandel",
+      "quest_id": "mission_figge_visit",
+      "quest_title": "Skrotjakt hos Figge",
+      "loot_parts": [
+        "car_engine_v8",
+        "car_supercharger_chrome"
+      ],
+      "secret_id": "secret_scrapyard_magnet",
+      "secret_hint": "Bruk Figges hesteskomagnet på bilvraket bakerst for å finne en ødelagt rakett-del."
+    },
+    {
+      "id": "gas_station",
+      "name": "Bensinstasjonen",
+      "quadrant": "SW",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.39,
+        0.53
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/gas_station_day_bg.jpg",
+      "npc_ids": [
+        "npc_old_mechanic"
+      ],
+      "activity_type": "service_and_shop",
+      "activity_label": "Gratis tanking, lakkfarger, rykter & dekktrykk-test",
+      "quest_id": "mission_fuel_delivery",
+      "quest_title": "Tomt på pumpa",
+      "loot_parts": [
+        "car_fuel_barrel",
+        "car_extra_headlights"
+      ],
+      "secret_id": "secret_gas_station_bell",
+      "secret_hint": "Ring tre ganger i servicebjella for å få en hemmelig retro-lakk av gamlemekanikeren."
+    },
+    {
+      "id": "sawmill",
+      "name": "Sagbruket ved elva",
+      "quadrant": "SE",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.52,
+        0.45
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/bakgrunn_hostskog_sagbruk.jpg",
+      "npc_ids": [
+        "npc_var_lumberjack",
+        "npc_blacksmith"
+      ],
+      "activity_type": "repair_and_craft",
+      "activity_label": "Reparer vannhjulet & hent spesialskåret treverk",
+      "quest_id": "mission_sawmill_wheel",
+      "quest_title": "Vannhjulet står stille",
+      "loot_parts": [
+        "house_wall_red_timber",
+        "car_spoiler_wood",
+        "house_porch_veranda"
+      ],
+      "secret_id": "secret_sawmill_beaver",
+      "secret_hint": "Ta et Polaroid-bilde ved steinbroa i høstskogen og finn et gammelt trehjul ved tømmerstabelen."
+    },
+    {
+      "id": "village_square",
+      "name": "Bygdetorget",
+      "quadrant": "SE",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.62,
+        0.59
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/village_square_day_bg.jpg",
+      "npc_ids": [
+        "npc_postman",
+        "npc_shopkeeper",
+        "npc_baker",
+        "npc_florist",
+        "npc_vet"
+      ],
+      "activity_type": "minigame_mail_run",
+      "activity_label": "Minispill: Postrute på tid, oppslagstavle & landhandel",
+      "quest_id": "mission_mail_run",
+      "quest_title": "Ekspresspost i bygda",
+      "loot_parts": [
+        "house_garden_greenhouse",
+        "house_window_muntins",
+        "car_extra_woodstove"
+      ],
+      "secret_id": "secret_village_noticeboard",
+      "secret_hint": "Les alle lappene på bygdas oppslagstavle for karttips til Smuglervika og Gruvedalen."
+    },
+    {
+      "id": "harbor_quay",
+      "name": "Havnegata & brygga",
+      "quadrant": "SE",
+      "allowed_modes": [
+        "CAR",
+        "BOAT"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.7,
+        0.65
+      ],
+      "pin_type": "pin_anchor",
+      "background": "res://assets/art/backgrounds/bakgrunn_havnegate_dag.jpg",
+      "npc_ids": [
+        "npc_fisherman",
+        "npc_cafe_host",
+        "npc_var_dockworker"
+      ],
+      "activity_type": "trade_and_dock",
+      "activity_label": "Bytt fanget fisk mot båtdeler & veksle mellom bil og båt",
+      "quest_id": "mission_harbor_coffee",
+      "quest_title": "Varm kaffe til fyret",
+      "loot_parts": [
+        "boat_cabin_wheelhouse",
+        "boat_awning_striped"
+      ],
+      "secret_id": "secret_harbor_crates",
+      "secret_hint": "Rist på fiskekassene på kaia for å finne et gammelt messingkompass."
+    },
+    {
+      "id": "fairground",
+      "name": "Utstillingsplassen",
+      "quadrant": "SE",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.67,
+        0.72
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/exhibition_ground_bg.jpg",
+      "npc_ids": [
+        "npc_race_judge",
+        "npc_var_tall_judge"
+      ],
+      "activity_type": "vehicle_show",
+      "activity_label": "Kjøretøyutstilling i 3 klasser: Raskest, Koseligst & Sprøest bygg",
+      "quest_id": "mission_cozy_car_show",
+      "quest_title": "Bygdas koseligste doning",
+      "loot_parts": [
+        "car_extra_woodstove",
+        "boat_hull_bathtub",
+        "house_garden_doghouse"
+      ],
+      "secret_id": "secret_fairground_bell",
+      "secret_hint": "Still ut et bygg med både vedovn og fluktstol (Fri Mekk) for hemmelig dommerpokal."
+    },
+    {
+      "id": "grand_prix_track",
+      "name": "Bygde-Grand Prix-banen",
+      "quadrant": "SE",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "",
+      "map_pos": [
+        0.65,
+        0.84
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/grand_prix_start_bg.jpg",
+      "npc_ids": [
+        "rival",
+        "npc_race_judge"
+      ],
+      "activity_type": "race_grand_prix",
+      "activity_label": "Finaleløp: Bygde-Grand Prix (3 runder mot 3 rivaler) + tidskjøring",
+      "quest_id": "mission_grand_prix",
+      "quest_title": "Bygde-Grand Prix",
+      "loot_parts": [
+        "car_extra_rocket",
+        "boat_engine_outboard"
+      ],
+      "secret_id": "secret_gp_haybale",
+      "secret_hint": "Finn snarveien bak høyballene i sving 2 på treningsrunden for ekstra skrotpoeng."
+    },
+    {
+      "id": "mountain_tunnel",
+      "name": "Fjelltunnelen",
+      "quadrant": "NW_LOW",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [
+        "dark_tunnel"
+      ],
+      "fog_zone": "",
+      "map_pos": [
+        0.19,
+        0.43
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/mountain_tunnel_bg.jpg",
+      "npc_ids": [
+        "npc_plumber"
+      ],
+      "activity_type": "obstacle_challenge",
+      "activity_label": "Mørk tunnelkjøring med frontlykter & steinrydding",
+      "quest_id": "mission_tunnel_delivery",
+      "quest_title": "Gjennom mørke kløfta",
+      "loot_parts": [
+        "car_extra_snowplow"
+      ],
+      "secret_id": "secret_tunnel_echo",
+      "secret_hint": "Tut med hornet midt inne i tunnelen for å avsløre en skjult skrotkasse i fjellnisjen."
+    },
+    {
+      "id": "mining_valley",
+      "name": "Gruvedalen",
+      "quadrant": "NW_LOW",
+      "allowed_modes": [
+        "CAR"
+      ],
+      "required_obstacles": [
+        "dark_tunnel"
+      ],
+      "fog_zone": "mining_valley",
+      "map_pos": [
+        0.27,
+        0.39
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/bakgrunn_gruvedalen.jpg",
+      "npc_ids": [
+        "npc_blacksmith",
+        "npc_plumber"
+      ],
+      "activity_type": "minigame_engine_repair",
+      "activity_label": "Benk-reparasjon på gammel gruvedampkjele & malmvogn-skattejakt",
+      "quest_id": "mission_mining_steam",
+      "quest_title": "Damp og belter i Gruvedalen",
+      "loot_parts": [
+        "car_engine_steam",
+        "car_wheel_tracks",
+        "plane_cowling_copper"
+      ],
+      "secret_id": "secret_mine_cart_cache",
+      "secret_hint": "Dytt den rustne malmvogna til enden av sporet for å finne en skjult Mester-tegning-bit."
+    },
+    {
+      "id": "weather_station",
+      "name": "Værstasjonen (Snøplatået)",
+      "quadrant": "NW_HIGH",
+      "allowed_modes": [
+        "PLANE"
+      ],
+      "required_obstacles": [
+        "snow"
+      ],
+      "fog_zone": "highlands",
+      "map_pos": [
+        0.07,
+        0.3
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/mountain_summit_day_bg.jpg",
+      "npc_ids": [
+        "npc_teacher",
+        "npc_var_radio_builder"
+      ],
+      "activity_type": "delivery_and_forecast",
+      "activity_label": "Snøskilanding, reparer vindmåler & lås opp værvarsel på radioen",
+      "quest_id": "mission_highland_weather",
+      "quest_title": "Stormvarsel på Snøplatået",
+      "loot_parts": [
+        "plane_engine_radial",
+        "plane_gear_skis"
+      ],
+      "secret_id": "secret_weather_radio",
+      "secret_hint": "Still inn radiomasta på riktig frekvens for å få live værmelding i hele spillet."
+    },
+    {
+      "id": "wilderness_cabin",
+      "name": "Villmarkshytta",
+      "quadrant": "NW_HIGH",
+      "allowed_modes": [
+        "PLANE",
+        "SEAPLANE"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "highlands",
+      "map_pos": [
+        0.13,
+        0.23
+      ],
+      "pin_type": "pin_red",
+      "background": "res://assets/art/backgrounds/forest_bridge_bg.jpg",
+      "npc_ids": [
+        "npc_ranger"
+      ],
+      "activity_type": "minigame_airdrop",
+      "activity_label": "Fallskjerm-postslipp over hytta (eller sjøfly-landing på fjellvannet)",
+      "quest_id": "mission_wilderness_airdrop",
+      "quest_title": "Post fra oven til Skogvokteren",
+      "loot_parts": [
+        "house_roof_turf_grass",
+        "house_wall_log_timber",
+        "plane_mail_drop_chute"
+      ],
+      "secret_id": "secret_wilderness_moose_photo",
+      "secret_hint": "Ta et Polaroid-bilde av elgen ved fjellvannet for ekstra utmerkelse i Mekke-boka."
+    },
+    {
+      "id": "eagle_peak_airstrip",
+      "name": "Ørnetoppen flystripe",
+      "quadrant": "NW_HIGH",
+      "allowed_modes": [
+        "PLANE"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "highlands",
+      "map_pos": [
+        0.36,
+        0.22
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/bakgrunn_ornetoppen_flystripe.jpg",
+      "npc_ids": [
+        "rival",
+        "npc_race_judge"
+      ],
+      "activity_type": "race_sky_barons",
+      "activity_label": "Finaleløp: Luftens Baroner (luftring-løype over fjellkjeden)",
+      "quest_id": "mission_sky_barons",
+      "quest_title": "Luftens Baroner",
+      "loot_parts": [
+        "plane_extra_floats",
+        "plane_wing_triplane"
+      ],
+      "secret_id": "secret_eagle_peak_rings",
+      "secret_hint": "Fly gjennom den høye gullringen over nordtoppen for hemmelig fly-lakk."
+    },
+    {
+      "id": "smugglers_cove",
+      "name": "Smuglervika",
+      "quadrant": "NE",
+      "allowed_modes": [
+        "BOAT"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "outer_sea",
+      "map_pos": [
+        0.72,
+        0.32
+      ],
+      "pin_type": "pin_anchor",
+      "background": "res://assets/art/backgrounds/bakgrunn_smuglervika.jpg",
+      "npc_ids": [
+        "npc_watchmaker"
+      ],
+      "activity_type": "treasure_hunt",
+      "activity_label": "Skjult vik (kun båt): Skattejakt etter sjeldne urverk- og båtdeler",
+      "quest_id": "mission_smugglers_gear",
+      "quest_title": "Urmakerens tapte skatt",
+      "loot_parts": [
+        "boat_hull_sardine",
+        "boat_figurehead_dragon"
+      ],
+      "secret_id": "secret_smuggler_naust",
+      "secret_hint": "Åpne den gamle trekassen bak naustet for å finne et messing-periskop."
+    },
+    {
+      "id": "shipwreck_beach",
+      "name": "Vrakstranda",
+      "quadrant": "NE",
+      "allowed_modes": [
+        "BOAT",
+        "SEAPLANE"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "outer_sea",
+      "map_pos": [
+        0.75,
+        0.44
+      ],
+      "pin_type": "pin_anchor",
+      "background": "res://assets/art/backgrounds/coastal_beach_bg.jpg",
+      "npc_ids": [
+        "npc_var_ferry_captain"
+      ],
+      "activity_type": "salvage_dig",
+      "activity_label": "Berging av gamle skipsdeler i sanda & drivved-sanking",
+      "quest_id": "mission_shipwreck_boiler",
+      "quest_title": "Skatten i skipsvraket",
+      "loot_parts": [
+        "boat_boiler_steam",
+        "boat_sail_patchwork"
+      ],
+      "secret_id": "secret_beach_bottle_mail",
+      "secret_hint": "Plukk opp flaskeposten i vannkanten for et hint til Krabbeholmen."
+    },
+    {
+      "id": "lighthouse_island",
+      "name": "Fyrtårnøya",
+      "quadrant": "NE",
+      "allowed_modes": [
+        "BOAT",
+        "SEAPLANE"
+      ],
+      "required_obstacles": [
+        "fog"
+      ],
+      "fog_zone": "outer_sea",
+      "map_pos": [
+        0.85,
+        0.4
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/lighthouse_island_bg.jpg",
+      "npc_ids": [
+        "npc_lighthouse_keeper"
+      ],
+      "activity_type": "lighthouse_repair",
+      "activity_label": "Tenn fyrlykta (fjerner tåke i skjærgården) & utsikts-Polaroid",
+      "quest_id": "mission_light_the_beacon",
+      "quest_title": "Lys over fjorden",
+      "loot_parts": [
+        "boat_foghorn_brass",
+        "boat_lantern_bow"
+      ],
+      "secret_id": "secret_lighthouse_telescope",
+      "secret_hint": "Se i fyrvokterens kikkert etter at lykta er tent for å markere alle skjulte skjær på kartet."
+    },
+    {
+      "id": "regatta_buoys",
+      "name": "Regatta-sunden",
+      "quadrant": "NE",
+      "allowed_modes": [
+        "BOAT"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "outer_sea",
+      "map_pos": [
+        0.8,
+        0.52
+      ],
+      "pin_type": "pin_star",
+      "background": "res://assets/art/backgrounds/regatta_start_bg.jpg",
+      "npc_ids": [
+        "rival",
+        "npc_race_judge"
+      ],
+      "activity_type": "race_regatta",
+      "activity_label": "Finaleløp: Fjord-regatta mellom bøyer i vind og bølger",
+      "quest_id": "mission_fjord_regatta",
+      "quest_title": "Fjord-regattaen",
+      "loot_parts": [
+        "plane_fuselage_wood",
+        "boat_pontoons_pair"
+      ],
+      "secret_id": "secret_regatta_tailwind",
+      "secret_hint": "Bruk lappeteppe-seilet i den østre strømmen for gratis fartsbonus."
+    },
+    {
+      "id": "crab_islet",
+      "name": "Krabbeholmen",
+      "quadrant": "NE",
+      "allowed_modes": [
+        "BOAT"
+      ],
+      "required_obstacles": [],
+      "fog_zone": "outer_sea",
+      "map_pos": [
+        0.94,
+        0.83
+      ],
+      "pin_type": "pin_anchor",
+      "background": "res://assets/art/backgrounds/dock_evening_bg.jpg",
+      "npc_ids": [
+        "npc_fisherman"
+      ],
+      "activity_type": "minigame_fishing",
+      "activity_label": "Minispill: Fjordfisking (kun båt) & tømme krabbeteiner",
+      "quest_id": "mission_fjord_fish",
+      "quest_title": "Fangst til Buffa",
+      "loot_parts": [
+        "boat_extra_fishing_rod",
+        "boat_crab_trap"
+      ],
+      "secret_id": "secret_golden_fjord_fish",
+      "secret_hint": "Fisk i skumringen med jernankeret ute for å fange den sjeldne gulltorsk-trofeet til Buffa."
+    }
+  ]
+}

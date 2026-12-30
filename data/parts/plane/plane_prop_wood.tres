@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/plane/prop_wood.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "plane_prop_wood"
+display_name = "Trepropell"
+description = "Håndskåret toblads propell som gir god trekkraft."
+category = 2
+slot_type = 11
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = false
+blueprint_key_part = false
+weight = 7.0
+power = 45.0
+grip = 0.0
+aerodynamics = 15.0
+buoyancy = 0.0
+lift = 10.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 15.0
+coziness = 10.0
+dashboard_action_id = ""
+solves_obstacles = Array[String]([])
+mulle_comment = "Flott balanse i bladet — ikke en vibrasjon!"

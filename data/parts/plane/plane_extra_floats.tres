@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/plane/extra_floats.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "plane_extra_floats"
+display_name = "Sjøfly-pontonger"
+description = "Lar flyet ta av og lande rett på fjorden."
+category = 2
+slot_type = 17
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = true
+weight = 22.0
+power = 0.0
+grip = 20.0
+aerodynamics = -5.0
+buoyancy = 130.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 20.0
+dashboard_action_id = ""
+solves_obstacles = Array[String]([])
+mulle_comment = "Både båt og fly i ett — nå snakker vi!"

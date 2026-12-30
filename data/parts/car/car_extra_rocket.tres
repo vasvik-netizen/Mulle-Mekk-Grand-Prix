@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/extra_rocket.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_extra_rocket"
+display_name = "Rakett-booster"
+description = "Hemmelig ekstradyse for de avgjørende sekundene i Bygde-Grand Prix."
+category = 0
+slot_type = 17
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = true
+blueprint_key_part = true
+weight = 28.0
+power = 85.0
+grip = 0.0
+aerodynamics = 10.0
+buoyancy = 0.0
+lift = 15.0
+fuel_type = 1
+fuel_capacity = 0.0
+fuel_burn_rate = 1.2
+cooling = -10.0
+coziness = 10.0
+dashboard_action_id = "booster"
+solves_obstacles = Array[String](["steep_hill"])
+mulle_comment = "Hold på hatten, Buffa — denne har litt ekstra krutt i hekken!"

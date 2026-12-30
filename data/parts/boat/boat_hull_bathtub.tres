@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/boat/hull_bathtub.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "boat_hull_bathtub"
+display_name = "Badekar-skrog"
+description = "Gammelt emaljebadekar med propp. Lett og uforglemmelig!"
+category = 1
+slot_type = 6
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = false
+weight = 32.0
+power = 0.0
+grip = 0.0
+aerodynamics = 0.0
+buoyancy = 105.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 45.0
+dashboard_action_id = ""
+solves_obstacles = Array[String]([])
+mulle_comment = "Husk proppen, ellers blir det vått på sokkene!"

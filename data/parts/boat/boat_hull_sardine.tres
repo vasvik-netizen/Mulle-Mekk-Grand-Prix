@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/boat/hull_sardine.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "boat_hull_sardine"
+display_name = "Sardinboks-skrog"
+description = "Kjempesardinboks ombygd til lynrask regattabåt."
+category = 1
+slot_type = 6
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = true
+blueprint_key_part = true
+weight = 36.0
+power = 0.0
+grip = 0.0
+aerodynamics = 20.0
+buoyancy = 135.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 20.0
+dashboard_action_id = ""
+solves_obstacles = Array[String](["low_bridge"])
+mulle_comment = "Flat og kjapp som en makrell!"

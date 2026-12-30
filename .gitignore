@@ -1,0 +1,24 @@
+# Godot 4 genererte filer
+.godot/
+*.translation
+export_presets.cfg
+builds/
+
+# Midlertidige og lokale testfiler
+user_data/
+*.tmp
+*.log
+
+# Python / asset-slicer
+__pycache__/
+*.pyc
+.venv/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Råark (ligger i tilknyttet Google Drive-mappe "Mulle Mekk - Stilark")
+assets/raw_sheets/*.png
+assets/raw_sheets/*.jpg

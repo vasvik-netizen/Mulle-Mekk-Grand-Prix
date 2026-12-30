@@ -1,0 +1,31 @@
+{
+  "_comment": "Legg samlede lydstriper (flere lyder etter hverandre med >= 0.2s stillhet imellom) i assets/raw_audio/ og kjør: python tools/slice_audio.py",
+  "strips": {
+    "animals_and_nature_strip.wav": {
+      "out_dir": "assets/audio/sfx",
+      "threshold_db": -36.0,
+      "min_silence_ms": 220.0,
+      "min_sound_ms": 80.0,
+      "names": [
+        "buffa_bark",
+        "buffa_happy",
+        "cow_moo",
+        "mud_squelch",
+        "water_splash"
+      ]
+    },
+    "workshop_foley_strip.wav": {
+      "out_dir": "assets/audio/sfx",
+      "threshold_db": -36.0,
+      "min_silence_ms": 200.0,
+      "min_sound_ms": 20.0,
+      "names": [
+        "wrench_ratchet",
+        "part_attach_thud",
+        "part_detach_pop",
+        "paint_spray",
+        "welding_spark"
+      ]
+    }
+  }
+}

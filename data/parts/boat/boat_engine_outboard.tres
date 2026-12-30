@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/boat/engine_outboard.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "boat_engine_outboard"
+display_name = "Påhengsmotor"
+description = "Pålitelig båtmotor som går støtt selv i motvind."
+category = 1
+slot_type = 2
+texture = ExtResource("2_tex")
+paintable = true
+requires_repair = false
+blueprint_key_part = false
+weight = 20.0
+power = 70.0
+grip = 0.0
+aerodynamics = 0.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 1
+fuel_capacity = 50.0
+fuel_burn_rate = 1.1
+cooling = 30.0
+coziness = 5.0
+dashboard_action_id = ""
+solves_obstacles = Array[String](["low_bridge"])
+mulle_comment = "Bare ett drag i snora, så skjærer vi gjennom bølgene!"

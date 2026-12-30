@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/car/extra_horn.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "car_extra_horn"
+display_name = "Messinghorn"
+description = "Gammeldags bærtehorn som får enhver ku til å skvette til side."
+category = 0
+slot_type = 17
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = false
+blueprint_key_part = false
+weight = 4.0
+power = 0.0
+grip = 0.0
+aerodynamics = 0.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 0
+fuel_capacity = 0.0
+fuel_burn_rate = 0.0
+cooling = 0.0
+coziness = 15.0
+dashboard_action_id = "horn"
+solves_obstacles = Array[String](["cows", "sheep"])
+mulle_comment = "BÆRT-BÆRT! Nå hører hele bygda at vi kommer."

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/PartData.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/parts/plane/engine_radial.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = "plane_engine_radial"
+display_name = "Stjernemotor"
+description = "Klassisk sjusylindret flymotor med masse kraft over høyfjellet."
+category = 2
+slot_type = 2
+texture = ExtResource("2_tex")
+paintable = false
+requires_repair = true
+blueprint_key_part = true
+weight = 42.0
+power = 150.0
+grip = 0.0
+aerodynamics = 5.0
+buoyancy = 0.0
+lift = 0.0
+fuel_type = 1
+fuel_capacity = 0.0
+fuel_burn_rate = 2.2
+cooling = 25.0
+coziness = 15.0
+dashboard_action_id = ""
+solves_obstacles = Array[String](["steep_hill"])
+mulle_comment = "Den stjernemotoren synger som et helt kor!"
