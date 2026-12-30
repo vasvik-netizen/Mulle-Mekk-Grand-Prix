@@ -1,7 +1,7 @@
 extends GutTest
 
 func test_snap_point_accepts_matching_slot_and_rejects_mismatch() -> void:
-	var sp := autofree(SnapPoint.new())
+	var sp: SnapPoint = autofree(SnapPoint.new())
 	sp.accepted_slot = PartData.SlotType.WHEEL
 
 	var wheel := PartData.new()
@@ -15,7 +15,7 @@ func test_snap_point_accepts_matching_slot_and_rejects_mismatch() -> void:
 	assert_true(sp.can_accept(engine, true), "Free Mekk mode should accept any slot type")
 
 func test_snap_point_detach_clears_slot() -> void:
-	var sp := autofree(SnapPoint.new())
+	var sp: SnapPoint = autofree(SnapPoint.new())
 	sp.accepted_slot = PartData.SlotType.ENGINE
 	var engine := PartData.new()
 	engine.id = "car_engine_mower"
